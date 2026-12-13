@@ -258,9 +258,13 @@ The following screenshots illustrate the Streamlit application.
 
 ![Dashboard Overview](screenshots/dashboard_overview.png)
 
-**Portfolio Allocation & Risk Metrics**
+**Portfolio Allocation**
 
-![Portfolio Allocation](screenshots/portfolio_allocation.png)(screenshots/metrics.png)
+![Portfolio Allocation](screenshots/portfolio_allocation.png)
+
+**Risk Metrics**
+
+![Risk Metrics](screenshots/metrics.png)
 
 **Efficient Frontier & Strategy Comparison**
 
